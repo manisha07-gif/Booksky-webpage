@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOKSKY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>BOOKSKY</h1>
+    </div>
+
+    <div class="container">
+
+        <div class="book-container">
+            <h2>The Alchemist</h2><br>
+            <h5>Paulo Coelho</h5><br>
+
+
+            <p>
+                This novel tells the story of Santiago, a young shepherd who dreams of discovering 
+                treasure in Egypt. Along his journey, he learns important life lessons 
+                about following dreams, listening to the heart, and trusting the journey. 
+                The book emphasizes that when you truly desire something, the universe 
+                helps you achieve it. It is inspiring and philosophical.
+            </p>
+
+            <button>DELETE</button>
+            <button onclick="editBook(event)">EDIT</button>
+        </div>
+
+    </div>
+
+
+    <div class="popup-overlay"></div>
+
+    <div class="popup-box">
+        <h2>ADD BOOK</h2>
+        <form>
+
+       
+            <input type="text" placeholder="Book Title" id="book-title-input">
+            <input type="text" placeholder="Book Author" id="book-author-input">
+
+            <textarea placeholder="Short description" id="book-description-input"></textarea>
+
+            <button id="add-book">ADD</button>
+            <button id="cancel-popup">CANCEL</button>
+
+        </form>
+    </div>
+
+
+    <button class="add-button" id="add-popup-button">+</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
